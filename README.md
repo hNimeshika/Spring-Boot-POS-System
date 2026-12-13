@@ -107,8 +107,10 @@ Database creation script: `database/create_database.sql`
 - Invoice generation
 - Online deployment
 
-## Author
+## 👥 Group Members
 
-**H. Nimeshika**
-
+### 1. H. Nimeshika
 GitHub: [@hNimeshika](https://github.com/hNimeshika)
+
+### 2. Osmi Thennakoon
+GitHub: [@Osmi1110](https://github.com/Osmi1110)
