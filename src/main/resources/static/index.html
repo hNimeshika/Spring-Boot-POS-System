@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>POS System | Store Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#" data-page="dashboard"><span>ϟ</span> POS System</a>
+    <nav>
+      <button class="nav-link active" data-page="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-link" data-page="customers"><span>♟</span> Customers</button>
+      <button class="nav-link" data-page="items"><span>▣</span> Items</button>
+      <button class="nav-link" data-page="orders"><span>🛒</span> Orders</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="online-dot"></span> Admin Online</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><p class="eyebrow">STORE MANAGEMENT</p><h1 id="pageHeading">Dashboard</h1></div>
+      <div class="admin"><span>Admin<br><small>Online</small></span><b>A</b></div>
+    </header>
+    <div id="message" role="status"></div>
+    <section id="pageContent"></section>
+    <footer>© 2026 POS System · Spring Boot + MySQL</footer>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
