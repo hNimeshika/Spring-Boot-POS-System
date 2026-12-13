@@ -107,6 +107,11 @@ Database creation script: `database/create_database.sql`
 - Invoice generation
 - Online deployment
 
+## 📸 Application Screenshots
+
+### Dashboard
+![POS Dashboard](screenshots/dashboard.png)
+
 ## 👥 Group Members
 
 ### 1. H. Nimeshika
