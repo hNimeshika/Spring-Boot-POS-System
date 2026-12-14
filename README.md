@@ -4,6 +4,11 @@ A Point of Sale (POS) System developed using Spring Boot, Java, MySQL, HTML, CSS
 
 This project is designed to manage customers, products, inventory, and sales through a simple and user-friendly interface.
 
+## 🌐 Live Demo
+
+**Live POS System:** [https://spring-boot-pos-system-production.up.railway.app](https://spring-boot-pos-system-production.up.railway.app)
+
+
 ## Features
 
 - Dashboard with sales and business summaries
